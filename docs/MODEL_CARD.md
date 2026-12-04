@@ -1,6 +1,6 @@
 # Model Card: Legal Case Outcome Classifier
 
-Last updated: 2026-12-02
+Last updated: 2026-12-04
 
 ## Overview
 
